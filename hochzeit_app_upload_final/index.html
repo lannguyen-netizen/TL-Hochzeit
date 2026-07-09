@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tiến Thành & Phương Lan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="phone">
+    <header class="hero">
+      <div class="lang-switch">
+        <button class="lang active" data-lang="de">DE</button>
+        <button class="lang" data-lang="vi">VI</button>
+      </div>
+      <button class="hamburger" aria-label="Menü"><span></span><span></span><span></span></button>
+
+      <div class="orchid orchid-left">
+        <span>✿</span><span>❀</span><span>✿</span><span>❀</span>
+      </div>
+      <div class="orchid orchid-right">
+        <span>❀</span><span>✿</span><span>❀</span><span>✿</span>
+      </div>
+
+      <div class="peacock-main">🦚</div>
+      <div class="gold-sparks"></div>
+
+      <div class="monogram">TL</div>
+      <div class="names">Tiến Thành<br><small>&</small><br>Phương Lan</div>
+      <div class="date">22.08.2026</div>
+      <div class="divider">— ✦ —</div>
+    </header>
+
+    <section class="content-card">
+      <div class="faint-flower left">✿</div>
+      <div class="faint-peacock">🦚</div>
+
+      <h1 id="welcome">Willkommen!</h1>
+      <p id="intro">Schön, dass du heute mit uns feierst.</p>
+
+      <div class="seat">
+        <div id="seatCaption" class="seat-caption">Dein Platz</div>
+        <div id="seatValue" class="seat-value">...</div>
+        <div class="seat-flower flower-a">❀</div>
+        <div class="seat-flower flower-b">❀</div>
+      </div>
+
+      <div class="grid">
+        <a class="tile" id="photoLink" target="_blank" rel="noopener">
+          <span class="icon camera"></span><b id="photosTitle">Fotos</b><p id="photosText">Hochlade deine schönsten Momente in unser gemeinsames Album.</p><em>→</em>
+        </a>
+        <a class="tile" id="musicLink" target="_blank" rel="noopener">
+          <span class="icon music"></span><b id="musicTitle">Musikwunsch</b><p id="musicText">Wähle deinen Lieblingssong für die Tanzfläche.</p><em>→</em>
+        </a>
+        <a class="tile" id="guestbookLink" target="_blank" rel="noopener">
+          <span class="icon heartmail"></span><b id="guestbookTitle">Gästebuch</b><p id="guestbookText">Hinterlasse uns liebe Worte und Wünsche.</p><em>→</em>
+        </a>
+        <a class="tile" href="#ablauf">
+          <span class="icon calendar"></span><b id="scheduleTitle">Ablauf</b><p id="scheduleText">Alle Programmpunkte auf einen Blick.</p><em>→</em>
+        </a>
+        <a class="tile" href="#menu">
+          <span class="icon cloche"></span><b id="menuTitle">Menü & Getränke</b><p id="menuText">Buffet, Getränke und Informationen zum Abend.</p><em>→</em>
+        </a>
+        <a class="tile" href="#infos">
+          <span class="icon gift"></span><b id="infoTitle">Infos & Service</b><p id="infoText">Location, Hotels, Taxi und mehr.</p><em>→</em>
+        </a>
+      </div>
+
+      <div class="red-band">
+        <span>♥</span>
+        <p id="thanks">Wir freuen uns, diesen besonderen Tag mit dir zu teilen!</p>
+        <strong>Tiến Thành & Phương Lan</strong>
+      </div>
+    </section>
+
+    <nav class="bottom-nav">
+      <a class="active" href="#"><span class="nav-home"></span><small id="navStart">Start</small></a>
+      <a id="navPhotoLink" target="_blank"><span class="nav-camera"></span><small id="navPhotos">Fotos</small></a>
+      <a id="navMusicLink" target="_blank"><span class="nav-music"></span><small id="navMusic">Musik</small></a>
+      <a id="navGuestbookLink" target="_blank"><span class="nav-heart"></span><small id="navGuestbook">Gästebuch</small></a>
+      <a href="#menu"><span class="nav-menu"></span><small id="navMenu">Menü</small></a>
+      <a href="#infos"><span class="nav-more"></span><small id="navMore">Mehr</small></a>
+    </nav>
+  </main>
+
+  <section class="modal" id="ablauf">
+    <div class="modal-box"><a href="#" class="close">×</a><h2 id="modalScheduleTitle">Ablauf</h2>
+      <div class="timeline">
+        <div><b>15:00 – 15:30</b><span>Đón khách / Empfang</span></div>
+        <div><b>15:30 – 16:30</b><span>Lễ cưới / Trauung</span></div>
+        <div><b>16:30 – 17:00</b><span>Cắt bánh cưới & Kaffee</span></div>
+        <div><b>17:00 – 18:00</b><span>Chụp hình lưu niệm / Fotos</span></div>
+        <div><b>18:00 – 18:30</b><span>Khai tiệc Buffet</span></div>
+        <div><b>18:30</b><span>Party</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="modal" id="menu">
+    <div class="modal-box"><a href="#" class="close">×</a><h2 id="modalMenuTitle">Menü & Getränke</h2>
+      <p><strong>Buffet:</strong> Vorspeisen, Hauptspeisen, Kinderbuffet und Beilagen gemäß Tischaufsteller.</p>
+      <p><strong>Getränke:</strong> Wein, Bier, alkoholfreie Getränke und Longdrinks gemäß Tischaufsteller.</p>
+    </div>
+  </section>
+
+  <section class="modal" id="infos">
+    <div class="modal-box"><a href="#" class="close">×</a><h2 id="modalInfoTitle">Infos & Service</h2>
+      <ul><li>Geschenkewünsche</li><li>Übernachtung & Hotels</li><li>Anfahrt & Parken</li><li>Kontakt am Hochzeitstag</li></ul>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
